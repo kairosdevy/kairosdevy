@@ -1,4 +1,4 @@
-# Hi, I'm HarixDev 👋
+# Hi, I'm Kaïros 👋
 
 I'm a French developer specialized in **Minecraft plugins**, **server management**, and **modding** for **Minecraft** and **Farming Simulator**.
 
