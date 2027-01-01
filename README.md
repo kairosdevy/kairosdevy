@@ -4,7 +4,11 @@
 
 **Développeur français · Minecraft Bedrock et applications de bureau**
 
-[Jadoria](#jadoria) &nbsp; / &nbsp; [KaïrenCalc](#kairencalc) &nbsp; / &nbsp; [KaïrenServ](#kairenserv) &nbsp; / &nbsp; [Activité GitHub](#activite)
+<a href="#jadoria"><img height="26" src="https://img.shields.io/badge/Jadoria-a6e3a1?style=flat" alt="Jadoria"></a>
+<a href="#jadoria-launcher"><img height="26" src="https://img.shields.io/badge/Jadoria%20Launcher-a6e3a1?style=flat" alt="Jadoria Launcher"></a>
+<a href="#kairencalc"><img height="26" src="https://img.shields.io/badge/Ka%C3%AFrenCalc-cba6f7?style=flat" alt="KaïrenCalc"></a>
+<a href="#kairenserv"><img height="26" src="https://img.shields.io/badge/Ka%C3%AFrenServ-cba6f7?style=flat" alt="KaïrenServ"></a>
+<a href="#activite"><img height="26" src="https://img.shields.io/badge/Activit%C3%A9%20GitHub-313244?style=flat" alt="Activité GitHub"></a>
 
 </div>
 
@@ -33,6 +37,16 @@ Deux objets illustrent cette approche. L’**UnclaimFinder** affiche un pourcent
 - **Classement** — Les joueurs peuvent déposer des ressources pour gagner des points. Le menu indique la quantité choisie et demande une confirmation avant le dépôt.
 - **Administration** — Je prépare des outils pour protéger les zones de construction, gérer les portails et faciliter le travail des modérateurs.
 
+<a name="jadoria-launcher"></a>
+
+### Jadoria Launcher
+
+**Lanceur dédié à Jadoria** · En développement · Minecraft Bedrock
+
+Je prépare un lanceur pour réunir les informations du serveur et l’accès au jeu dans une seule fenêtre. L’objectif est de permettre aux joueurs de vérifier si Jadoria est accessible, de lire les dernières notes de mise à jour et de lancer Minecraft Bedrock depuis l’application.
+
+En cas de maintenance, je souhaite afficher directement le message de l’équipe pour que les joueurs sachent pourquoi le serveur est indisponible avant de tenter de se connecter.
+
 <a name="kairencalc"></a>
 
 ### KaïrenCalc
@@ -58,7 +72,11 @@ J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une m
 
 L’application permet aussi d’importer un serveur existant, de vérifier les ports disponibles et de surveiller la mémoire utilisée par chaque serveur. Son interface reprend les couleurs sombres et les accents mauves de **Catppuccin Mocha**.
 
-[**Télécharger KaïrenServ**](https://github.com/kairosdevy/KairenServ/releases) &nbsp; · &nbsp; [Consulter le dépôt](https://github.com/kairosdevy/KairenServ) &nbsp; · &nbsp; [Signaler un problème](https://github.com/kairosdevy/KairenServ/issues)
+<p align="center">
+<a href="https://github.com/kairosdevy/KairenServ/releases"><img height="26" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20Ka%C3%AFrenServ-cba6f7?style=flat" alt="Télécharger KaïrenServ"></a>
+<a href="https://github.com/kairosdevy/KairenServ"><img height="26" src="https://img.shields.io/badge/Voir%20le%20d%C3%A9p%C3%B4t-313244?style=flat" alt="Voir le dépôt"></a>
+<a href="https://github.com/kairosdevy/KairenServ/issues"><img height="26" src="https://img.shields.io/badge/Signaler%20un%20probl%C3%A8me-313244?style=flat" alt="Signaler un problème"></a>
+</p>
 
 ## Technologies
 
@@ -80,6 +98,6 @@ L’application permet aussi d’importer un serveur existant, de vérifier les 
 
 <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kairosdevy&amp;bg_color=1e1e2e&amp;color=cdd6f4&amp;line=cba6f7&amp;point=a6e3a1&amp;area=true&amp;area_color=cba6f7&amp;hide_border=true&amp;days=30&amp;radius=10&amp;custom_title=Contributions%20sur%2030%20jours" alt="Contributions quotidiennes des 30 derniers jours">
 
-[Consulter l’historique des contributions](https://github.com/kairosdevy#js-contribution-activity)
+<a href="https://github.com/kairosdevy#js-contribution-activity"><img height="26" src="https://img.shields.io/badge/Historique%20des%20contributions-cba6f7?style=flat" alt="Historique des contributions"></a>
 
 </div>
