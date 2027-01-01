@@ -18,6 +18,20 @@ Ce que j’aime le plus, c’est travailler sur toutes les étapes d’une fonct
 
 Je développe aussi des applications de bureau sous le nom **Kaïren**. Après la gestion de serveurs avec **KaïrenServ**, je m’intéresse à un sujet du quotidien avec **KaïrenCalc**, une application pour mieux suivre son budget.
 
+## 📈 Mon activité GitHub
+
+<div align="center">
+
+[![Dernière activité publique sur GitHub en UTC](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fkairosdevy%2Fevents%2Fpublic&query=%24%5B0%5D.created_at&label=Derni%C3%A8re%20activit%C3%A9%20publique%20%28UTC%29&color=a6e3a1&labelColor=313244&style=flat-square)](https://github.com/kairosdevy#js-contribution-activity)
+
+![Mes contributions GitHub du dernier mois](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kairosdevy&bg_color=1e1e2e&color=cdd6f4&line=cba6f7&point=a6e3a1&area=true&area_color=cba6f7&hide_border=true&custom_title=Mes%20contributions%20du%20dernier%20mois)
+
+![Mes contributions, ma série de jours consécutifs et mon record](https://streak-stats.demolab.com/?user=kairosdevy&locale=fr&hide_border=true&background=1E1E2E&stroke=45475A&ring=CBA6F7&fire=FAB387&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CBA6F7&sideLabels=A6E3A1&dates=BAC2DE)
+
+[Voir le détail de mes contributions](https://github.com/kairosdevy#js-contribution-activity)
+
+</div>
+
 ## 🚧 Mes projets en cours
 
 <a name="jadoria"></a>
