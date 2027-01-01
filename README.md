@@ -79,7 +79,7 @@ L’application permet aussi d’importer un serveur existant, de vérifier les 
 | Technologie | Ce que j’en fais |
 | :--- | :--- |
 | **Java · PowerNukkitX** | Plugins de gameplay, économie et outils de modération pour Jadoria. |
-| **PHP · PocketMine-MP** | Développement de plugins pour Minecraft Bedrock. |
+| **PHP · PocketMine-MP / Altay** | Développement de plugins pour Minecraft Bedrock. |
 | **JSON UI · Packs de ressources** | Menus personnalisés, textures de blocs et objets en jeu. |
 
 ---
