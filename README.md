@@ -10,6 +10,8 @@
 
 ## À propos de moi
 
+Mon pseudo, c’est **Kaïros**. J’ai **21 ans** et je suis un développeur français passionné de jeux vidéo. Je passe une bonne partie de mon temps sur **Minecraft Bedrock**, entre les sessions de jeu et le développement de mon serveur **Jadoria**. J’aime aussi les jeux de simulation, surtout **Farming Simulator 25** et **Euro Truck Simulator 2**.
+
 J’ai commencé à créer des outils pour répondre à des besoins que je rencontre en jouant ou en administrant des serveurs. Sur Minecraft Bedrock, ça peut être un objet qui change la façon d’explorer une base ou une commande qui fait gagner du temps à l’équipe de modération.
 
 Ce que j’aime le plus, c’est travailler sur toutes les étapes d’une fonctionnalité. Pour un nouvel objet, je dessine sa texture, je programme son comportement, puis je le teste en jeu. C’est souvent là que je découvre les petits détails à revoir, comme une information difficile à lire en plein combat ou un menu qui demande trop de clics.
