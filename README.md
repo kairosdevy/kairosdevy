@@ -80,9 +80,9 @@ Je développe KaïrenCalc pour suivre un budget mensuel. Dès l’ouverture de l
 
 **Gestion de serveurs Minecraft Bedrock**
 
-![Statut · Disponible](https://img.shields.io/badge/Statut-Disponible-a6e3a1?labelColor=313244&style=flat-square) ![Système · Windows](https://img.shields.io/badge/Syst%C3%A8me-Windows-cba6f7?labelColor=313244&style=flat-square)
+![Statut · Disponible](https://img.shields.io/badge/Statut-Disponible-a6e3a1?labelColor=313244&style=flat-square) ![Systèmes · Windows, macOS et Linux](https://img.shields.io/badge/Syst%C3%A8mes-Windows%2C%20macOS%20et%20Linux-cba6f7?labelColor=313244&style=flat-square)
 
-J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une même fenêtre sous Windows. Je peux par exemple lancer un serveur de test, suivre sa console pendant que j’essaie un plugin, puis l’arrêter et sauvegarder son dossier avant la prochaine modification.
+J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une même fenêtre. L’application est disponible sur **Windows**, **macOS** (Intel et Apple Silicon) et **Linux**. Je peux par exemple lancer un serveur de test, suivre sa console pendant que j’essaie un plugin, puis l’arrêter et sauvegarder son dossier avant la prochaine modification.
 
 L’application permet aussi d’importer un serveur existant, de vérifier les ports disponibles et de surveiller la mémoire utilisée par chaque serveur. Son interface reprend les couleurs sombres et les accents mauves de **Catppuccin Mocha**.
 
