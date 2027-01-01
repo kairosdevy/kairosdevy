@@ -26,7 +26,9 @@ En dehors de Minecraft, je joue surtout à **Farming Simulator 25** et à **Euro
 
 ### Jadoria
 
-**Serveur Minecraft Bedrock** · En développement · Java et PowerNukkitX
+**Serveur PvP Factions sur Minecraft Bedrock**
+
+![Statut · En développement](https://img.shields.io/badge/Statut-En%20d%C3%A9veloppement-f9e2af?labelColor=313244&style=flat-square) ![Développement · Java et PowerNukkitX](https://img.shields.io/badge/D%C3%A9veloppement-Java%20et%20PowerNukkitX-a6e3a1?labelColor=313244&style=flat-square)
 
 Je conçois les plugins, les interfaces et le pack de ressources de Jadoria. L’un des défis du projet consiste à donner aux factions des moyens de repérer une base adverse tout en laissant une part d’exploration aux joueurs.
 
@@ -37,21 +39,29 @@ Deux objets illustrent cette approche. L’**UnclaimFinder** affiche un pourcent
 - **Classement** — Les joueurs peuvent déposer des ressources pour gagner des points. Le menu indique la quantité choisie et demande une confirmation avant le dépôt.
 - **Administration** — Je prépare des outils pour protéger les zones de construction, gérer les portails et faciliter le travail des modérateurs.
 
+---
+
 <a name="jadoria-launcher"></a>
 
 ### Jadoria Launcher
 
-**Lanceur dédié à Jadoria** · En développement · Minecraft Bedrock
+**Lanceur pour Minecraft Java et Bedrock**
 
-Je prépare un lanceur pour réunir les informations du serveur et l’accès au jeu dans une seule fenêtre. L’objectif est de permettre aux joueurs de vérifier si Jadoria est accessible, de lire les dernières notes de mise à jour et de lancer Minecraft Bedrock depuis l’application.
+![Statut · En développement](https://img.shields.io/badge/Statut-En%20d%C3%A9veloppement-f9e2af?labelColor=313244&style=flat-square) ![Éditions · Java et Bedrock](https://img.shields.io/badge/%C3%89ditions-Java%20et%20Bedrock-a6e3a1?labelColor=313244&style=flat-square)
 
-En cas de maintenance, je souhaite afficher directement le message de l’équipe pour que les joueurs sachent pourquoi le serveur est indisponible avant de tenter de se connecter.
+Je développe **Jadoria Launcher** pour permettre aux joueurs de choisir entre **Minecraft Java Edition** et **Minecraft Bedrock Edition** depuis une même fenêtre.
+
+Avant de lancer le jeu, les joueurs pourront consulter l’état du serveur et les dernières notes de mise à jour. Pendant une maintenance, le lanceur affichera le message de l’équipe pour expliquer l’interruption.
+
+---
 
 <a name="kairencalc"></a>
 
 ### KaïrenCalc
 
-**Gestion des finances personnelles** · En développement · Windows et Linux
+**Gestion des finances personnelles**
+
+![Statut · En développement](https://img.shields.io/badge/Statut-En%20d%C3%A9veloppement-f9e2af?labelColor=313244&style=flat-square) ![Systèmes · Windows et Linux](https://img.shields.io/badge/Syst%C3%A8mes-Windows%20et%20Linux-cba6f7?labelColor=313244&style=flat-square)
 
 Je développe KaïrenCalc pour suivre un budget mensuel. Dès l’ouverture de l’application, je veux pouvoir voir ce qu’il me restera après les dépenses prévues, puis retrouver les opérations qui pèsent le plus dans le mois.
 
@@ -62,11 +72,15 @@ Je développe KaïrenCalc pour suivre un budget mensuel. Dès l’ouverture de l
 | Solde prévisionnel | Estimer ce qu’il restera une fois les dépenses prévues déduites. |
 | Export PDF | Conserver un récapitulatif du mois pour le comparer aux suivants. |
 
+---
+
 <a name="kairenserv"></a>
 
 ### KaïrenServ
 
-**Gestion de serveurs Minecraft Bedrock** · Disponible sur Windows
+**Gestion de serveurs Minecraft Bedrock**
+
+![Statut · Disponible](https://img.shields.io/badge/Statut-Disponible-a6e3a1?labelColor=313244&style=flat-square) ![Système · Windows](https://img.shields.io/badge/Syst%C3%A8me-Windows-cba6f7?labelColor=313244&style=flat-square)
 
 J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une même fenêtre sous Windows. Je peux par exemple lancer un serveur de test, suivre sa console pendant que j’essaie un plugin, puis l’arrêter et sauvegarder son dossier avant la prochaine modification.
 
