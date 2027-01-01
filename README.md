@@ -4,11 +4,11 @@
 
 **Développeur français · Minecraft Bedrock et applications de bureau**
 
-<a href="#jadoria"><img height="26" src="https://img.shields.io/badge/Jadoria-a6e3a1?style=flat" alt="Jadoria"></a>
-<a href="#jadoria-launcher"><img height="26" src="https://img.shields.io/badge/Jadoria%20Launcher-a6e3a1?style=flat" alt="Jadoria Launcher"></a>
-<a href="#kairencalc"><img height="26" src="https://img.shields.io/badge/Ka%C3%AFrenCalc-cba6f7?style=flat" alt="KaïrenCalc"></a>
-<a href="#kairenserv"><img height="26" src="https://img.shields.io/badge/Ka%C3%AFrenServ-cba6f7?style=flat" alt="KaïrenServ"></a>
-<a href="#activite"><img height="26" src="https://img.shields.io/badge/Activit%C3%A9%20GitHub-313244?style=flat" alt="Activité GitHub"></a>
+[![Jadoria](https://img.shields.io/badge/Jadoria-a6e3a1?style=flat-square)](#jadoria)
+[![Jadoria Launcher](https://img.shields.io/badge/Jadoria%20Launcher-a6e3a1?style=flat-square)](#jadoria-launcher)
+[![KaïrenCalc](https://img.shields.io/badge/Ka%C3%AFrenCalc-cba6f7?style=flat-square)](#kairencalc)
+[![KaïrenServ](https://img.shields.io/badge/Ka%C3%AFrenServ-cba6f7?style=flat-square)](#kairenserv)
+[![Activité GitHub](https://img.shields.io/badge/Activit%C3%A9%20GitHub-313244?style=flat-square)](#activite)
 
 </div>
 
@@ -72,11 +72,13 @@ J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une m
 
 L’application permet aussi d’importer un serveur existant, de vérifier les ports disponibles et de surveiller la mémoire utilisée par chaque serveur. Son interface reprend les couleurs sombres et les accents mauves de **Catppuccin Mocha**.
 
-<p align="center">
-<a href="https://github.com/kairosdevy/KairenServ/releases"><img height="26" src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20Ka%C3%AFrenServ-cba6f7?style=flat" alt="Télécharger KaïrenServ"></a>
-<a href="https://github.com/kairosdevy/KairenServ"><img height="26" src="https://img.shields.io/badge/Voir%20le%20d%C3%A9p%C3%B4t-313244?style=flat" alt="Voir le dépôt"></a>
-<a href="https://github.com/kairosdevy/KairenServ/issues"><img height="26" src="https://img.shields.io/badge/Signaler%20un%20probl%C3%A8me-313244?style=flat" alt="Signaler un problème"></a>
-</p>
+<div align="center">
+
+[![Télécharger KaïrenServ](https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20Ka%C3%AFrenServ-cba6f7?style=flat-square)](https://github.com/kairosdevy/KairenServ/releases)
+[![Voir le dépôt](https://img.shields.io/badge/Voir%20le%20d%C3%A9p%C3%B4t-313244?style=flat-square)](https://github.com/kairosdevy/KairenServ)
+[![Signaler un problème](https://img.shields.io/badge/Signaler%20un%20probl%C3%A8me-313244?style=flat-square)](https://github.com/kairosdevy/KairenServ/issues)
+
+</div>
 
 ## Technologies
 
@@ -98,6 +100,6 @@ L’application permet aussi d’importer un serveur existant, de vérifier les 
 
 <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kairosdevy&amp;bg_color=1e1e2e&amp;color=cdd6f4&amp;line=cba6f7&amp;point=a6e3a1&amp;area=true&amp;area_color=cba6f7&amp;hide_border=true&amp;days=30&amp;radius=10&amp;custom_title=Contributions%20sur%2030%20jours" alt="Contributions quotidiennes des 30 derniers jours">
 
-<a href="https://github.com/kairosdevy#js-contribution-activity"><img height="26" src="https://img.shields.io/badge/Historique%20des%20contributions-cba6f7?style=flat" alt="Historique des contributions"></a>
+[![Historique des contributions](https://img.shields.io/badge/Historique%20des%20contributions-cba6f7?style=flat-square)](https://github.com/kairosdevy#js-contribution-activity)
 
 </div>
