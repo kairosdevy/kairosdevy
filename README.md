@@ -1,40 +1,90 @@
 <div align="center">
 
-# Kaïros
+# Salut, moi c’est Kaïros 👋
 
-**Développeur français · Minecraft Bedrock & Farming Simulator 25**
+**Développeur français · Plugins Minecraft Bedrock et applications de bureau**
 
-[![KaïrenServ](https://img.shields.io/badge/Ka%C3%AFrenServ-T%C3%A9l%C3%A9charger-cba6f7?style=for-the-badge&labelColor=1e1e2e)](https://github.com/kairosdevy/KairenServ/releases)
-[![CustomiesExtended](https://img.shields.io/badge/CustomiesExtended-Code_source-a6e3a1?style=for-the-badge&labelColor=1e1e2e)](https://github.com/kairosdevy/CustomiesExtended)
+[🌿 Jadoria](#jadoria) &nbsp; · &nbsp; [📊 KaïrenCalc](#kairencalc) &nbsp; · &nbsp; [💜 KaïrenServ](#kairenserv)
 
 </div>
 
-Je développe des plugins pour les serveurs sur lesquels je joue et des outils pour les administrer. Ce que je préfère, c’est partir d’une idée de gameplay, dessiner la texture d’un objet, coder son comportement et enfin le tester en jeu.
+## À propos de moi
 
-## 🌿 Jadoria
+J’ai commencé à créer des outils pour répondre à des besoins que je rencontre en jouant ou en administrant des serveurs. Sur Minecraft Bedrock, ça peut être un objet qui change la façon d’explorer une base ou une commande qui fait gagner du temps à l’équipe de modération.
 
-Je suis le fondateur de **Jadoria**, un serveur PvP Factions moddé en développement sur Minecraft Bedrock. J’y travaille en Java avec **PowerNukkitX** et je crée les textures et les interfaces du pack de ressources.
+Ce que j’aime le plus, c’est travailler sur toutes les étapes d’une fonctionnalité. Pour un nouvel objet, je dessine sa texture, je programme son comportement, puis je le teste en jeu. C’est souvent là que je découvre les petits détails à revoir, comme une information difficile à lire en plein combat ou un menu qui demande trop de clics.
 
-Parmi les mécaniques que je développe pour les joueurs qui explorent les bases adverses, il y a deux outils complémentaires.
+Je développe aussi des applications de bureau sous le nom **Kaïren**. Après la gestion de serveurs avec **KaïrenServ**, je m’intéresse à un sujet du quotidien avec **KaïrenCalc**, une application pour mieux suivre son budget.
 
-- **UnclaimFinder** indique un pourcentage de détection et le nombre de coffres, de tonneaux et de fours à proximité. La zone analysée se déplace avec lui.
-- **CaveBlock** permet de repérer les cavités à travers le terrain. En assemblant plusieurs blocs, le joueur agrandit sa fenêtre d’observation.
+## 🚧 Mes projets en cours
 
-## 🧰 Mes projets publics
+<a name="jadoria"></a>
 
-| Projet | À quoi ça sert |
+### 🌿 Jadoria · Serveur Minecraft Bedrock
+
+**Fondateur et développeur** · PvP Factions moddé · Java et PowerNukkitX
+
+Avec Jadoria, je prépare un serveur où les factions devront autant réfléchir à la façon de protéger leurs ressources qu’à celle de trouver les bases adverses. Je développe les plugins, les interfaces et le pack de ressources qui donnent au serveur son identité visuelle inspirée de la nature.
+
+#### À la recherche d’une base
+
+Imagine que tu traverses une zone à la recherche d’une base souterraine. Avec l’**UnclaimFinder** en main, tu peux suivre un pourcentage de détection et le nombre de coffres, de tonneaux et de fours à proximité. À mesure que tu avances, les nouvelles zones entrent dans le calcul et celles que tu laisses derrière toi en sortent.
+
+Une fois sur place, tu peux poser un **CaveBlock** pour observer les cavités à travers le terrain. En réunissant quatre blocs, tu obtiens une fenêtre plus large, sans bordures au centre. Tu peux alors repérer une galerie, mais il te reste à trouver un chemin pour y accéder.
+
+#### Les autres systèmes que je développe
+
+- **Économie** — Le Jadorn sert aux échanges courants. Le JadoVote et le JadoEvnt permettent de distinguer les récompenses des votes de celles des événements.
+- **Stockage** — Les coffres ont des capacités différentes selon leur rareté. Je travaille aussi sur un menu pour améliorer leur capacité directement en jeu.
+- **Classement** — Les joueurs peuvent déposer des ressources pour gagner des points. Le menu indique la quantité choisie et demande une confirmation avant le dépôt.
+- **Administration** — Je prépare des outils pour protéger les zones de construction, gérer les portails et faciliter le travail des modérateurs.
+
+<a name="kairencalc"></a>
+
+### 📊 KaïrenCalc · Application de gestion de budget
+
+**En développement** · Finances personnelles · Windows et Linux
+
+Avec KaïrenCalc, je veux pouvoir répondre facilement à deux questions en fin de mois. Combien me reste-t-il après les dépenses prévues ? Et quels postes ont pris le plus de place dans mon budget ?
+
+Je travaille sur un suivi mensuel qui permet de retrouver le détail d’une dépense tout en gardant une vue d’ensemble.
+
+| Fonction prévue | Utilité au quotidien |
 | :--- | :--- |
-| [**KaïrenServ**](https://github.com/kairosdevy/KairenServ) | Créer, configurer et démarrer des serveurs Minecraft Bedrock sous Windows depuis une seule interface. |
-| [**CustomiesExtended**](https://github.com/kairosdevy/CustomiesExtended) | Ajouter des objets et des blocs personnalisés à PocketMine-MP grâce à ma version dérivée de [Customies](https://github.com/CustomiesDevs/Customies). |
+| Revenus et dépenses | Regrouper les entrées et les sorties d’argent du mois. |
+| Catégories et sous-catégories | Distinguer, par exemple, le carburant, l’assurance et l’entretien dans le budget transport. |
+| Solde prévisionnel | Estimer ce qu’il restera une fois les dépenses prévues déduites. |
+| Export PDF | Conserver un récapitulatif du mois pour le comparer aux suivants. |
 
-## 🚧 KaïrenTP
+Je veux que les montants importants soient visibles dès l’ouverture de l’application et qu’on puisse accéder au détail d’une catégorie en quelques clics.
 
-Sur **Farming Simulator 25**, je passe des blocs aux mètres cubes de terre. Je personnalise des engins de travaux publics aux couleurs de KaïrenTP et je prépare une carte inspirée du secteur de Cambrai à Marquion, avec des chantiers de terrassement, de nivellement et de voirie.
+## 💜 Mon application disponible
+
+<a name="kairenserv"></a>
+
+### KaïrenServ · Gestion de serveurs Minecraft Bedrock
+
+J’ai créé **KaïrenServ** pour gérer plusieurs serveurs locaux depuis une même fenêtre sous Windows. Je peux par exemple lancer un serveur de test, suivre sa console pendant que j’essaie un plugin, puis l’arrêter et sauvegarder son dossier avant la prochaine modification.
+
+L’application permet aussi d’importer un serveur existant, de vérifier les ports disponibles et de surveiller la mémoire utilisée par chaque serveur. Son interface reprend les couleurs sombres et les accents mauves de **Catppuccin Mocha**.
+
+[![Télécharger KaïrenServ pour Windows](https://img.shields.io/badge/Ka%C3%AFrenServ-T%C3%A9l%C3%A9charger_pour_Windows-cba6f7?style=for-the-badge&labelColor=1e1e2e)](https://github.com/kairosdevy/KairenServ/releases)
+
+[Consulter le dépôt](https://github.com/kairosdevy/KairenServ) · [Signaler un problème](https://github.com/kairosdevy/KairenServ/issues)
+
+## 🛠️ Mes outils de développement
+
+| Technologie | Ce que j’en fais |
+| :--- | :--- |
+| **Java · PowerNukkitX** | Plugins de gameplay, économie et outils de modération pour Jadoria. |
+| **PHP · PocketMine-MP** | Développement de plugins pour Minecraft Bedrock. |
+| **JSON UI · Packs de ressources** | Menus personnalisés, textures de blocs et objets en jeu. |
 
 ---
 
 <div align="center">
 
-**Java** · PowerNukkitX &nbsp; / &nbsp; **PHP** · PocketMine-MP &nbsp; / &nbsp; **JSON UI** · Minecraft Bedrock
+**Une idée pour améliorer KaïrenServ ?**  
+[Propose-la sur GitHub](https://github.com/kairosdevy/KairenServ/issues)
 
 </div>
